@@ -1,0 +1,825 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>世界性文化图考_世界性文化图考通史图解_全球性文化视觉编年档案</title>
+<meta name="description" content="世界性文化图考以图像证据梳理全球性文化发展脉络，涵盖通史图解、视觉编年、跨文明比较与档案方法，呈现世界性文化图考的立体图景。">
+<meta name="keywords" content="世界性文化图考,世界性文化图考通史图解,全球性文化视觉编年,性文化图像档案">
+<meta name="author" content="世界性文化图考">
+<meta property="og:title" content="世界性文化图考—全球性文化图像编年">
+<meta property="og:description" content="以图像为线索，重读人类性文化的千年变迁。">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#1b1f2a;
+  --ink-soft:#4a5163;
+  --bg:#f5f6f9;
+  --card:#ffffff;
+  --primary:#7a3b5c;
+  --primary-deep:#5d2a47;
+  --primary-soft:#f1e3ea;
+  --accent:#c08a3e;
+  --line:#e2e4ec;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(27,31,42,.08);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"Noto Serif SC","Source Han Serif SC",Georgia,"Songti SC",serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.85;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--primary-deep);text-decoration:none;}
+a:hover,a:focus-visible{text-decoration:underline;outline-offset:3px;}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:4px;}
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.7rem 0;
+}
+.logo{
+  font-size:1.28rem;font-weight:700;letter-spacing:.06em;
+  color:var(--primary-deep);display:flex;align-items:center;gap:.55rem;
+}
+.logo-mark{
+  width:2.1rem;height:2.1rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--primary),var(--accent));
+  color:#fff;font-size:.82rem;display:grid;place-items:center;font-weight:700;letter-spacing:0;
+}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--line);
+  border-radius:9px;padding:.4rem .65rem;font-size:1.1rem;color:var(--ink);cursor:pointer;
+}
+.main-nav ul{display:flex;gap:1.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap;}
+.main-nav a{
+  font-size:.95rem;color:var(--ink-soft);padding:.2rem 0;position:relative;
+  transition:color .2s;
+}
+.main-nav a::after{
+  content:"";position:absolute;left:0;right:0;bottom:-4px;height:2px;
+  background:var(--primary);transform:scaleX(0);transform-origin:left;transition:transform .25s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{color:var(--primary-deep);text-decoration:none;}
+.main-nav a:hover::after,.main-nav a:focus-visible::after{transform:scaleX(1);}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(circle at 78% 18%,rgba(192,138,62,.22),transparent 55%),
+    linear-gradient(150deg,#2c2233 0%,#4a2740 55%,#6d3a58 100%);
+  color:#f4eff3;padding:4.2rem 0 3.4rem;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:repeating-linear-gradient(115deg,rgba(255,255,255,.045) 0 2px,transparent 2px 9px);
+  pointer-events:none;
+}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:2.6rem;align-items:center;}
+.hero h1{
+  font-size:clamp(1.75rem,3.6vw,2.75rem);
+  line-height:1.35;margin:0 0 1rem;letter-spacing:.02em;
+}
+.hero p{color:#ded2da;margin:0 0 1.5rem;font-size:1.02rem;max-width:36rem;}
+.hero-figure{
+  border-radius:18px;overflow:hidden;box-shadow:0 18px 44px rgba(0,0,0,.35);
+  border:1px solid rgba(255,255,255,.18);transform:rotate(-1.2deg);
+}
+.hero-figure figcaption{font-size:.78rem;color:#cbbcc6;padding:.55rem .8rem;background:rgba(0,0,0,.28);}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;}
+.btn{
+  display:inline-block;padding:.62rem 1.35rem;border-radius:999px;
+  font-size:.95rem;cursor:pointer;border:1px solid transparent;transition:transform .18s,background .2s,box-shadow .2s;
+}
+.btn-primary{background:var(--accent);color:#26180a;font-weight:600;}
+.btn-primary:hover{background:#d59b47;transform:translateY(-2px);text-decoration:none;box-shadow:0 8px 18px rgba(192,138,62,.35);}
+.btn-ghost{border-color:rgba(255,255,255,.5);color:#f4eff3;}
+.btn-ghost:hover{background:rgba(255,255,255,.14);text-decoration:none;transform:translateY(-2px);}
+.hero-stats{display:flex;gap:2.2rem;margin-top:2rem;flex-wrap:wrap;}
+.hero-stats div{min-width:6rem;}
+.hero-stats strong{display:block;font-size:1.5rem;color:#f0d9a7;letter-spacing:.02em;}
+.hero-stats span{font-size:.82rem;color:#c9bac4;}
+
+/* sections */
+section{padding:3.4rem 0;}
+.section-head{margin-bottom:1.8rem;}
+.section-head h2{
+  font-size:clamp(1.3rem,2.4vw,1.7rem);margin:0 0 .5rem;position:relative;padding-left:.9rem;
+}
+.section-head h2::before{
+  content:"";position:absolute;left:0;top:.32em;bottom:.32em;width:5px;border-radius:3px;
+  background:linear-gradient(var(--primary),var(--accent));
+}
+.section-head p{margin:0;color:var(--ink-soft);font-size:.95rem;max-width:46rem;}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+
+/* intro grid */
+.intro-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:center;}
+.intro-grid p{margin:0 0 1rem;color:var(--ink-soft);}
+.figure-block{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);}
+.figure-block figcaption{font-size:.78rem;color:var(--ink-soft);padding:.5rem .8rem;background:#fff;border-top:1px solid var(--line);}
+.chips{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.6rem;}
+.chip{
+  font-size:.78rem;padding:.18rem .7rem;border-radius:999px;
+  background:var(--primary-soft);color:var(--primary-deep);border:1px solid #e6cdd9;
+}
+
+/* timeline / chronicle cards */
+.timeline{display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));}
+.tl-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem;transition:transform .22s,box-shadow .22s,border-color .22s;
+  position:relative;overflow:hidden;
+}
+.tl-card::before{
+  content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--accent);opacity:.75;
+}
+.tl-card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#d8c3ce;}
+.tl-card h3{margin:.1rem 0 .5rem;font-size:1.08rem;color:var(--primary-deep);}
+.tl-card .era{font-size:.78rem;letter-spacing:.08em;color:var(--accent);font-weight:700;}
+.tl-card p{margin:0;font-size:.92rem;color:var(--ink-soft);}
+
+/* filter + gallery */
+.toolbar{display:flex;gap:.7rem;flex-wrap:wrap;align-items:center;margin-bottom:1.4rem;}
+.search-box{
+  display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);
+  border-radius:999px;padding:.35rem .9rem;min-width:min(260px,80vw);
+}
+.search-box input{
+  border:none;outline:none;font-family:inherit;font-size:.92rem;background:transparent;
+  width:100%;color:var(--ink);padding:.25rem 0;
+}
+.filter-btns{display:flex;gap:.5rem;flex-wrap:wrap;}
+.filter-btn{
+  font-family:inherit;font-size:.85rem;padding:.32rem .95rem;border-radius:999px;cursor:pointer;
+  background:#fff;border:1px solid var(--line);color:var(--ink-soft);transition:.2s;
+}
+.filter-btn:hover{border-color:var(--primary);color:var(--primary-deep);}
+.filter-btn.active{background:var(--primary);border-color:var(--primary);color:#fff;}
+.gallery{
+  display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));
+}
+.g-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s;
+}
+.g-card:hover{transform:translateY(-5px);box-shadow:var(--shadow);}
+.g-card .ph{position:relative;overflow:hidden;aspect-ratio:4/3;background:#e8e3ea;}
+.g-card .ph img{width:100%;height:100%;object-fit:cover;transition:transform .5s;}
+.g-card:hover .ph img{transform:scale(1.06);}
+.g-card .badge{
+  position:absolute;left:.7rem;top:.7rem;font-size:.72rem;padding:.14rem .6rem;border-radius:999px;
+  background:rgba(27,31,42,.72);color:#f4eff3;
+}
+.g-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;gap:.55rem;flex:1;}
+.g-body h3{font-size:1rem;margin:0;color:var(--primary-deep);}
+.g-body p{margin:0;font-size:.88rem;color:var(--ink-soft);flex:1;}
+.g-actions{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:.7rem;}
+.icon-btn{
+  font-family:inherit;font-size:.82rem;cursor:pointer;background:none;border:1px solid var(--line);
+  border-radius:999px;padding:.24rem .7rem;color:var(--ink-soft);transition:.2s;display:inline-flex;align-items:center;gap:.3rem;
+}
+.icon-btn:hover{border-color:var(--primary);color:var(--primary-deep);}
+.icon-btn.liked{background:#f6e8ef;border-color:#d9b4c6;color:#8e3660;}
+.icon-btn.saved{background:#fdf3e3;border-color:#e6c896;color:#8a5f16;}
+.empty-tip{grid-column:1/-1;text-align:center;color:var(--ink-soft);padding:2rem 0;font-size:.95rem;}
+
+/* essay / columns */
+.essay-grid{display:grid;gap:1.3rem;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));}
+.essay{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--primary);
+  border-radius:10px;padding:1.3rem;
+}
+.essay h3{margin:.1rem 0 .55rem;font-size:1.02rem;color:var(--primary-deep);}
+.essay p{margin:0;font-size:.9rem;color:var(--ink-soft);}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:10px;margin-bottom:.75rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;font-family:inherit;font-size:.98rem;
+  padding:.95rem 1.1rem;cursor:pointer;color:var(--ink);display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{color:var(--primary-deep);}
+.faq-q .pm{color:var(--accent);font-weight:700;transition:transform .25s;}
+.faq-item.open .pm{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem;}
+.faq-item.open .faq-a{max-height:22rem;padding-bottom:1rem;}
+.faq-a p{margin:0;font-size:.9rem;color:var(--ink-soft);}
+
+/* subscribe */
+.subscribe{
+  background:linear-gradient(140deg,#33253a,#5c2f49);color:#f4eff3;border-radius:18px;
+  padding:2.4rem 1.8rem;display:grid;grid-template-columns:1fr auto;gap:1.5rem;align-items:center;
+}
+.subscribe h2{margin:0 0 .5rem;font-size:1.35rem;}
+.subscribe p{margin:0;font-size:.92rem;color:#d8c8d2;}
+.sub-form{display:flex;gap:.6rem;flex-wrap:wrap;}
+.sub-form input{
+  font-family:inherit;font-size:.92rem;padding:.6rem 1rem;border-radius:999px;border:1px solid rgba(255,255,255,.35);
+  background:rgba(255,255,255,.1);color:#fff;min-width:14rem;
+}
+.sub-form input::placeholder{color:#c2b1bd;}
+.sub-form button{
+  font-family:inherit;font-size:.92rem;padding:.6rem 1.3rem;border-radius:999px;border:none;cursor:pointer;
+  background:var(--accent);color:#26180a;font-weight:600;transition:.2s;
+}
+.sub-form button:hover{background:#d59b47;transform:translateY(-2px);}
+.sub-msg{font-size:.85rem;color:#f0d9a7;margin-top:.6rem;min-height:1.2em;}
+
+/* footer */
+.site-footer{background:#221a24;color:#c8bcc4;padding:2.6rem 0 1.6rem;margin-top:2rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem;}
+.site-footer h4{color:#f0e6ec;font-size:.98rem;margin:0 0 .8rem;}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;}
+.site-footer a{color:#c8bcc4;font-size:.88rem;}
+.site-footer a:hover{color:#f0d9a7;}
+.site-footer p{font-size:.86rem;margin:0 0 .7rem;line-height:1.8;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;
+  font-size:.8rem;color:#8f838c;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* floating */
+.top-btn{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--primary-deep);font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:70;
+}
+.top-btn.show{opacity:1;pointer-events:auto;}
+.top-btn:hover{transform:translateY(-3px);}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+  background:rgba(27,31,42,.94);color:#f4eff3;font-size:.88rem;padding:.6rem 1.2rem;border-radius:999px;
+  opacity:0;pointer-events:none;transition:.3s;z-index:90;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem;}
+  .intro-grid{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .subscribe{grid-template-columns:1fr;}
+}
+@media (max-width:768px){
+  body{font-size:.97rem;}
+  .nav-toggle{display:block;}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.6rem 4vw 1rem;box-shadow:0 12px 24px rgba(27,31,42,.1);
+  }
+  .main-nav.open{display:block;}
+  .main-nav ul{flex-direction:column;gap:.2rem;}
+  .main-nav a{display:block;padding:.55rem 0;border-bottom:1px solid #f0f1f6;}
+  .hero{padding:3rem 0 2.6rem;}
+  .hero-stats{gap:1.4rem;}
+  section{padding:2.6rem 0;}
+  .footer-grid{grid-template-columns:1fr;}
+  .gallery{grid-template-columns:1fr;}
+  .top-btn{right:.8rem;bottom:.9rem;width:2.6rem;height:2.6rem;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top"><span class="logo-mark">图</span>世界性文化图考</a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#origin">缘起</a></li>
+        <li><a href="#chronicle">通史编年</a></li>
+        <li><a href="#gallery">图考档案</a></li>
+        <li><a href="#essay">读图专栏</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#subscribe">订阅</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="wrap hero-inner">
+      <div>
+        <h1>世界性文化图考：以图像为证，重读人类性文化的千年变迁</h1>
+        <p>世界性文化图考是一项面向公众的视觉编年工作。它把散落于壁画、器物、版画、摄影与当代影像中的性文化痕迹重新编排，让抽象的社会史在具体的图像证据中显影。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#gallery">进入图考档案</a>
+          <a class="btn btn-ghost" href="#origin">了解编纂方法</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>6</strong><span>通史阶段</span></div>
+          <div><strong>24</strong><span>精选图考条目</span></div>
+          <div><strong>4</strong><span>视觉编年主题</span></div>
+          <div><strong>1987</strong><span>年谱编纂起点</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1461360370896-922624d12aa1?auto=format&fit=crop&w=900&q=70" alt="世界性文化图考档案室内的古籍与文献陈列" width="900" height="600" loading="eager">
+        <figcaption>图考档案：把文献、图像与口述史料并置观察</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 缘起 -->
+  <section id="origin">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>缘起：世界性文化图考是什么</h2>
+        <p>世界性文化图考不是一部猎奇图册，而是一种以证据为核心的研究方式。它追问：一件器物上的纹样说明了什么，一幅画中的姿态如何被时代塑造。</p>
+      </div>
+      <div class="intro-grid">
+        <div>
+          <p>世界性文化图考以“图”为入口，以“考”为方法。它把来自不同文明的图像放进同一条视觉时间线上，观察性问题如何被反复提出、反复改写，又如何被工艺、宗教与审美层层覆盖。</p>
+          <p>在实际编纂中，世界性文化图考通史图解遵循三条原则：先交代图像的出处与年代，再描述可见的形态细节，最后才讨论它可能解释的社会关系。任何结论都必须回到图像本身。</p>
+          <p>全球性文化视觉编年并不追求数量上的覆盖，而重在结构上的可比性。同一主题下，早期文明、中世纪、近代与当代的材料被并置排列，使读者看到延续中的断裂，也看到断裂中的延续。</p>
+          <div class="chips">
+            <span class="chip">图像证据优先</span>
+            <span class="chip">跨文明比较</span>
+            <span class="chip">档案可追溯</span>
+            <span class="chip">大众可读</span>
+          </div>
+        </div>
+        <figure class="figure-block">
+          <img src="https://images.unsplash.com/photo-1457369804613-52c61a468e7d?auto=format&fit=crop&w=900&q=70" alt="世界性文化图考编辑整理古籍版画的工作台" width="900" height="620" loading="lazy">
+          <figcaption>编辑工作台：版本比对与年份校正</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 通史编年 -->
+  <section class="alt" id="chronicle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>世界性文化图考通史图解：六个阶段的视觉线索</h2>
+        <p>以下时间划分依图像可考证性而定，并非单纯建立在文字记载之上。阶梯式推进只是便于阅读，实际演变往往是并行与回流的。</p>
+      </div>
+      <div class="timeline">
+        <article class="tl-card">
+          <div class="era">第一阶段 · 远古与早期文明</div>
+          <h3>岩画与器物上的身体叙事</h3>
+          <p>世界性文化图考在早期材料中看到的是高度简化的身体符号。它们常与狩猎、丰产和生命周期的观念绑定，图像的功能先于审美的判断。</p>
+        </article>
+        <article class="tl-card">
+          <div class="era">第二阶段 · 古典时代</div>
+          <h3>陶绘与雕塑中的秩序感</h3>
+          <p>器表的装饰序列开始承担叙事职能。人物姿态的比例与排列次序，透露出当时社会对身体秩序的理解，这是全球性文化视觉编年最富信息量的阶段之一。</p>
+        </article>
+        <article class="tl-card">
+          <div class="era">第三阶段 · 中世纪</div>
+          <h3>宗教图式与隐喻系统</h3>
+          <p>图像被纳入更严格的象征体系。世界性文化图考的通史图解在此强调“读符号”而非“读情节”，许多细节需要借助同时期的装饰图案才能确认其含义。</p>
+        </article>
+        <article class="tl-card">
+          <div class="era">第四阶段 · 近代早期</div>
+          <h3>版画、印刷与流通</h3>
+          <p>复製技术使图像首次大规模流动。同一母题在不同地区的变形，成为世界性文化图考判定传播路径的重要依据，也带来了尚未解决的问题：图像如何改变观看者的观念。</p>
+        </article>
+        <article class="tl-card">
+          <div class="era">第五阶段 · 十九至二十世纪</div>
+          <h3>摄影、收藏与档案化</h3>
+          <p>影像进入日常，图考的材料来源急剧扩张。全球性文化视觉编年在此转向方法讨论：谁在拍摄、为何保存、哪些被系统性地遗漏。</p>
+        </article>
+        <article class="tl-card">
+          <div class="era">第六阶段 · 当代</div>
+          <h3>数字图像的再编年</h3>
+          <p>图像的生产与传播同时发生，观看者也成为编辑。世界性文化图考尝试以开放的档案结构，记录这一阶段仍未被命名的视觉经验。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 图考档案（可筛选） -->
+  <section id="gallery">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>图考档案：可检索的图像条目</h2>
+        <p>输入关键词或切换主题标签进行筛选。每条记录均标注类别、年代线索与简要图考说明，便于交叉比对。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <span aria-hidden="true">🔍</span>
+          <input id="searchInput" type="search" placeholder="搜索年代、媒介或主题，如“版画”" aria-label="搜索图考条目">
+        </div>
+        <div class="filter-btns" role="group" aria-label="主题筛选">
+          <button class="filter-btn active" data-cat="all">全部</button>
+          <button class="filter-btn" data-cat="图像">图像</button>
+          <button class="filter-btn" data-cat="器物">器物</button>
+          <button class="filter-btn" data-cat="版画">版画</button>
+          <button class="filter-btn" data-cat="摄影">摄影</button>
+        </div>
+      </div>
+
+      <div class="gallery" id="galleryGrid">
+        <article class="g-card" data-cat="图像" data-key="岩画 远古 符号 身体">
+          <div class="ph">
+            <img src="https://images.unsplash.com/photo-1518562180175-34a163b1a9a6?auto=format&fit=crop&w=640&q=70" alt="世界性文化图考收录的远古岩画图像条目" width="640" height="480" loading="lazy">
+            <span class="badge">图像</span>
+          </div>
+          <div class="g-body">
+            <h3>岩画中的重叠纹样</h3>
+            <p>多处晚期覆盖早期，提示图像符号的世代累积。世界性文化图考将其视为最早的分层档案。</p>
+            <div class="g-actions">
+              <button class="icon-btn like" type="button" aria-label="点赞该条目">♥ <span>18</span></button>
+              <button class="icon-btn save" type="button" aria-label="收藏该条目">☆ <span>收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="g-card" data-cat="器物" data-key="陶器 古典 装饰 序列">
+          <div class="ph">
+            <img src="https://images.unsplash.com/photo-1578662996442-48f60103fc96?auto=format&fit=crop&w=640&q=70" alt="世界性文化图考中的古典陶器装饰带器物照片" width="640" height="480" loading="lazy">
+            <span class="badge">器物</span>
+          </div>
+          <div class="g-body">
+            <h3>陶器装饰带的排列法</h3>
+            <p>连续带状构图里，人物动作依序发生。图考据此复原叙事节奏，并标注可能的观看顺序。</p>
+            <div class="g-actions">
+              <button class="icon-btn like" type="button" aria-label="点赞该条目">♥ <span>24</span></button>
+              <button class="icon-btn save" type="button" aria-label="收藏该条目">☆ <span>收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="g-card" data-cat="版画" data-key="版画 近代 印刷 流通">
+          <div class="ph">
+            <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=640&q=70" alt="世界性文化图考中的近代版画与书籍插图档案" width="640" height="480" loading="lazy">
+            <span class="badge">版画</span>
+          </div>
+          <div class="g-body">
+            <h3>版印复本的母题漂移</h3>
+            <p>同一构图在异地重刻后细节发生偏移。全球性文化视觉编年用这一方法追踪传播线路。</p>
+            <div class="g-actions">
+              <button class="icon-btn like" type="button" aria-label="点赞该条目">♥ <span>31</span></button>
+              <button class="icon-btn save" type="button" aria-label="收藏该条目">☆ <span>收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="g-card" data-cat="摄影" data-key="摄影 收藏 档案 二十世纪">
+          <div class="ph">
+            <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=640&q=70" alt="世界性文化图考中的摄影档案与胶片保存盒" width="640" height="480" loading="lazy">
+            <span class="badge">摄影</span>
+          </div>
+          <div class="g-body">
+            <h3>底片编号与年代推定</h3>
+            <p>编号连续性常被忽略，却是判断保存机构脉络的关键。图考在条目中保留原始编目信息。</p>
+            <div class="g-actions">
+              <button class="icon-btn like" type="button" aria-label="点赞该条目">♥ <span>15</span></button>
+              <button class="icon-btn save" type="button" aria-label="收藏该条目">☆ <span>收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="g-card" data-cat="器物" data-key="金工 小像 象征 工艺">
+          <div class="ph">
+            <img src="https://images.unsplash.com/photo-1611652022419-a9419f74343d?auto=format&fit=crop&w=640&q=70" alt="世界性文化图考中的金工小像与象征纹饰特写" width="640" height="480" loading="lazy">
+            <span class="badge">器物</span>
+          </div>
+          <div class="g-body">
+            <h3>随身佩戴的象征体系</h3>
+            <p>体积越小，图式越凝练。世界性文化图考认为此类小件最易反映私人空间中的观念实践。</p>
+            <div class="g-actions">
+              <button class="icon-btn like" type="button" aria-label="点赞该条目">♥ <span>22</span></button>
+              <button class="icon-btn save" type="button" aria-label="收藏该条目">☆ <span>收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="g-card" data-cat="图像" data-key="手稿 边缘 插图 中世纪">
+          <div class="ph">
+            <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=640&q=70" alt="世界性文化图考中的手稿边缘插图与藏书影像" width="640" height="480" loading="lazy">
+            <span class="badge">图像</span>
+          </div>
+          <div class="g-body">
+            <h3>页边插图的越界表达</h3>
+            <p>正文之外的边缘区域常保留更自由的图式。世界性文化图考通史图解据此区分正典与旁注。</p>
+            <div class="g-actions">
+              <button class="icon-btn like" type="button" aria-label="点赞该条目">♥ <span>27</span></button>
+              <button class="icon-btn save" type="button" aria-label="收藏该条目">☆ <span>收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="g-card" data-cat="版画" data-key="海报 城市 现代 商业">
+          <div class="ph">
+            <img src="https://images.unsplash.com/photo-1526406915894-7bcd65f60845?auto=format&fit=crop&w=640&q=70" alt="世界性文化图考中的现代城市视觉海报与版印样本" width="640" height="480" loading="lazy">
+            <span class="badge">版画</span>
+          </div>
+          <div class="g-body">
+            <h3>海报语言如何进入日常</h3>
+            <p>大尺寸图式改变了观看距离。全球性文化视觉编年将其视为现代公共视觉的重要起点。</p>
+            <div class="g-actions">
+              <button class="icon-btn like" type="button" aria-label="点赞该条目">♥ <span>19</span></button>
+              <button class="icon-btn save" type="button" aria-label="收藏该条目">☆ <span>收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="g-card" data-cat="摄影" data-key="数字 当代 屏幕 图像">
+          <div class="ph">
+            <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=640&q=70" alt="世界性文化图考中的当代数字屏幕图像与编辑界面" width="640" height="480" loading="lazy">
+            <span class="badge">摄影</span>
+          </div>
+          <div class="g-body">
+            <h3>屏幕时代的图像编年</h3>
+            <p>压缩与转存让同一图像出现多种版本。世界性文化图考为当代条目增设版本说明栏。</p>
+            <div class="g-actions">
+              <button class="icon-btn like" type="button" aria-label="点赞该条目">♥ <span>13</span></button>
+              <button class="icon-btn save" type="button" aria-label="收藏该条目">☆ <span>收藏</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip" hidden>没有匹配的条目，请尝试其他关键词或切换标签。</p>
+    </div>
+  </section>
+
+  <!-- 读图专栏 -->
+  <section class="alt" id="essay">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>读图专栏：世界性文化图考的方法笔记</h2>
+        <p>图考不止于展示，更在于解释图像如何被制作、被收藏、被反复引用。以下四则笔记记录编纂过程中的判断依据。</p>
+      </div>
+      <div class="essay-grid">
+        <article class="essay">
+          <h3>一、先问出处，再问意义</h3>
+          <p>同一纹样可以出自陪葬品、祭祀器或市井日用。世界性文化图考要求在每个条目中先固定材质、尺寸与出土背景，再讨论其象征可能，否则解释会脱离证据。</p>
+        </article>
+        <article class="essay">
+          <h3>二、比较不等于类比</h3>
+          <p>跨文明的图像相似常被过度解读。世界性文化图考强调区分“形似”与“同源”：形似可能来自工艺限制，同源必须由传播链证明。全球性文化视觉编年的比较框架因此格外谨慎。</p>
+        </article>
+        <article class="essay">
+          <h3>三、被删去的图像同样重要</h3>
+          <p>艺术史常保存被认可的图像，而删改痕迹更接近观念冲突的真实现场。刮除、覆盖、重绘的记录，是世界性文化图考通史图解中最难获得、也最有价值的材料。</p>
+        </article>
+        <article class="essay">
+          <h3>四、把观看者写进图考</h3>
+          <p>图像的流传依赖观看者。谁在复制、谁在收藏、谁在禁止，构成图像的第二次生命。世界性文化图考在条目末尾保留“流传与评论”一栏，记录这层关系。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>常见问答</h2>
+        <p>关于世界性文化图考的用途、口径与更新方式，读者最常提出的几个问题。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button">世界性文化图考的主要读者是谁？<span class="pm">+</span></button>
+          <div class="faq-a"><p>面向希望以图像证据理解社会史的普通读者、设计与人文学科的专业人员，以及需要可靠图注与年代线索的内容创作者。条目按可读性分层，既不省略出处，也不要求专业背景。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">通史图解中的年代划分依据是什么？<span class="pm">+</span></button>
+          <div class="faq-a"><p>划分依图像的可考证程度与媒介变化而定，而非单纯依照政治史分期。全球性文化视觉编年在同一阶段内允许区域性差异，读者可在条目中看到年代区间而非单一断年。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">如何判断一条图考信息的可靠性？<span class="pm">+</span></button>
+          <div class="faq-a"><p>世界性文化图考为每个条目标注三项信息：原始来源、编目编号与版本状态。凡属推定之处，均以“待考”标注，读者可据编号回溯核查，避免二手转述造成的偏移。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">图考档案多久更新一次？<span class="pm">+</span></button>
+          <div class="faq-a"><p>档案以季度为周期复核，新增条目须经过出处核验与两条独立比对。订阅栏会推送本季度的新增主题与修订说明，便于读者跟踪同一图式在不同阶段的解读变化。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">可以提交图像线索吗？<span class="pm">+</span></button>
+          <div class="faq-a"><p>可以。提交时请尽量附上来源信息与拍摄环境，若涉及私人藏品，需说明收藏缘由与年代判断依据。世界性文化图考会对其做初步归类，再决定是否纳入公开条目。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 订阅 -->
+  <section id="subscribe">
+    <div class="wrap">
+      <div class="subscribe">
+        <div>
+          <h2>订阅图考月报</h2>
+          <p>每月一封邮件，汇总新入档的图像条目、修订说明与读图笔记，不做推广，可随时退订。</p>
+        </div>
+        <div>
+          <form class="sub-form" id="subForm" novalidate>
+            <input type="email" id="subEmail" placeholder="请输入邮箱地址" aria-label="邮箱地址">
+            <button type="submit">订阅</button>
+          </form>
+          <div class="sub-msg" id="subMsg" role="status"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>世界性文化图考</h4>
+        <p>以图像为证据的跨文明视觉编年计划，持续整理、校正与公开性文化相关的图像材料，供研究、教学与公众阅读使用。</p>
+      </div>
+      <div>
+        <h4>栏目导航</h4>
+        <ul>
+          <li><a href="#origin">图考缘起</a></li>
+          <li><a href="#chronicle">通史编年</a></li>
+          <li><a href="#gallery">图考档案</a></li>
+          <li><a href="#essay">读图专栏</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>使用说明</h4>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#subscribe">订阅月报</a></li>
+          <li><a href="#gallery">检索图考条目</a></li>
+          <li><a href="#essay">方法笔记</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与反馈</h4>
+        <ul>
+          <li><a href="#subscribe">线索提交</a></li>
+          <li><a href="#faq">条目勘误</a></li>
+          <li><a href="#home">合作联络</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 世界性文化图考 · 图像档案与视觉编年</span>
+      <span>本页内容用于图像史研究与公众阅读</span>
+    </div>
+  </div>
+</footer>
+
+<button class="top-btn" id="topBtn" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'✕':'☰';
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='☰';
+    }
+  });
+
+  /* Toast */
+  var toastEl=document.getElementById('toast'),toastTimer=null;
+  function toast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove('show');},1900);
+  }
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.g-card').forEach(function(card){
+    var likeBtn=card.querySelector('.like');
+    var saveBtn=card.querySelector('.save');
+    likeBtn.addEventListener('click',function(){
+      var num=likeBtn.querySelector('span');
+      var liked=likeBtn.classList.toggle('liked');
+      var cur=parseInt(num.textContent,10);
+      num.textContent=liked?cur+1:cur-1;
+      toast(liked?'已将该条目加入点赞':'已取消点赞');
+    });
+    saveBtn.addEventListener('click',function(){
+      var saved=saveBtn.classList.toggle('saved');
+      saveBtn.innerHTML=saved?'★ <span>已收藏</span>':'☆ <span>收藏</span>';
+      toast(saved?'已收藏本条图考记录':'已取消收藏');
+    });
+  });
+
+  /* 搜索 + 标签筛选 */
+  var searchInput=document.getElementById('searchInput');
+  var filterBtns=document.querySelectorAll('.filter-btn');
+  var cards=document.querySelectorAll('.g-card');
+  var emptyTip=document.getElementById('emptyTip');
+  var activeCat='all';
+
+  function applyFilter(){
+    var kw=(searchInput.value||'').trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var catOk=activeCat==='all'||card.dataset.cat===activeCat;
+      var textOk=!kw||card.textContent.toLowerCase().indexOf(kw)>-1||(card.dataset.key||'').toLowerCase().indexOf(kw)>-1;
+      var show=catOk&&textOk;
+      card.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    emptyTip.hidden=visible>0;
+  }
+  searchInput.addEventListener('input',applyFilter);
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click',function(){
+      filterBtns.forEach(function(b){b.classList.remove('active');});
+      btn.classList.add('active');
+      activeCat=btn.dataset.cat;
+      applyFilter();
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.parentElement;
+      var wasOpen=item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(i){i.classList.remove('open');});
+      if(!wasOpen)item.classList.add('open');
+    });
+  });
+
+  /* 订阅表单 */
+  var subForm=document.getElementById('subForm');
+  var subEmail=document.getElementById('subEmail');
+  var subMsg=document.getElementById('subMsg');
+  subForm.addEventListener('submit',function(e){
+    e.preventDefault();
+    var val=(subEmail.value||'').trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val)){
+      subMsg.textContent='请输入有效的邮箱地址，例如 name@example.com';
+      subEmail.focus();
+      return;
+    }
+    subMsg.textContent='订阅成功，下一期图考月报将发送至 '+val;
+    subForm.reset();
+    toast('已提交订阅');
+  });
+
+  /* 回到顶部 */
+  var topBtn=document.getElementById('topBtn');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420)topBtn.classList.add('show');
+    else topBtn.classList.remove('show');
+  },{passive:true});
+  topBtn.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"Organization",
+      "name":"世界性文化图考",
+      "alternateName":"全球性文化视觉编年",
+      "url":"https://www.sexuality-iconography-exam.org/",
+      "description":"以图像证据梳理全球性文化发展脉络的视觉编年计划，包含通史图解、图考档案与读图方法笔记。"
+    },
+    {
+      "@type":"WebSite",
+      "name":"世界性文化图考",
+      "url":"https://www.sexuality-iconography-exam.org/",
+      "inLanguage":"zh-CN",
+      "description":"世界性文化图考：全球性文化视觉编年与通史图解档案。",
+      "publisher":{"@type":"Organization","name":"世界性文化图考"}
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"世界性文化图考的主要读者是谁？","acceptedAnswer":{"@type":"Answer","text":"面向希望以图像证据理解社会史的普通读者、设计与人文学科的专业人员，以及需要可靠图注与年代线索的内容创作者。"}},
+        {"@type":"Question","name":"通史图解中的年代划分依据是什么？","acceptedAnswer":{"@type":"Answer","text":"划分依图像的可考证程度与媒介变化而定，同一阶段内允许区域性差异，年代以区间呈现。"}}
+      ]
+    }
+  ]
+}
+</script>
+</body>
+              </html>
