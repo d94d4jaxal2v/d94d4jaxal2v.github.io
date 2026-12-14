@@ -1,0 +1,848 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>西北军军首次做零内蒙25cm_军军模型首作实录_零内蒙25cm手工体验</title>
+<meta name="description" content="西北军军首次做零内蒙25cm全记录：军军模型首作从选材、拼装到喷涂上色的完整过程，含25cm比例比例、零内蒙题材解析与新手建议。">
+<meta name="keywords" content="西北军军首次做零内蒙25cm,军军模型首作,零内蒙25cm,手办制作,模型拼装">
+<meta name="author" content="西北军军工作室">
+<meta property="og:title" content="西北军军首次做零内蒙25cm_军军模型首作实录">
+<meta property="og:description" content="记录西北军军第一次挑战零内蒙25cm模型的完整过程与经验总结。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f6f6b;
+  --brand-dark:#124a47;
+  --brand-light:#d9efec;
+  --accent:#d9773a;
+  --accent-light:#f7e6d8;
+  --ink:#1b2426;
+  --ink-soft:#4b5a5d;
+  --line:#d7e0df;
+  --bg:#f5f9f8;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 24px rgba(18,74,71,.09);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--brand);color:#fff}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(245,249,248,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{
+  font-size:1.15rem;font-weight:800;letter-spacing:.02em;color:var(--brand-dark);
+  display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:none;
+  background:linear-gradient(135deg,var(--brand),#3fa19b);
+  color:#fff;display:grid;place-items:center;font-size:.8rem;font-weight:800;
+}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:var(--card);
+  color:var(--brand-dark);border-radius:10px;padding:.45rem .7rem;font-size:.95rem;cursor:pointer;
+}
+.main-nav ul{display:flex;list-style:none;gap:.2rem;margin:0;padding:0;flex-wrap:wrap}
+.main-nav a{
+  display:block;padding:.5rem .7rem;border-radius:9px;font-size:.95rem;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible,.main-nav a.active{background:var(--brand-light);color:var(--brand-dark);text-decoration:none}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#124a47 0%,#1f6f6b 55%,#2b8f89 100%);
+  color:#eaf6f4;
+  padding:clamp(2.5rem,6vw,5rem) 0;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% auto;width:46vw;height:46vw;
+  background:radial-gradient(circle,rgba(217,119,58,.35),transparent 62%);pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;position:relative;z-index:1}
+.hero h1{font-size:clamp(1.65rem,4.4vw,2.75rem);line-height:1.3;margin:0 0 1rem;letter-spacing:.01em}
+.hero h1 span{color:#ffd5b3}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.08rem);color:#cfe9e5;margin:0 0 1.6rem;max-width:56ch}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.6rem;padding:0;list-style:none}
+.hero-tags li{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.24);
+  padding:.28rem .75rem;border-radius:999px;font-size:.85rem;
+}
+.btn-row{display:flex;flex-wrap:wrap;gap:.75rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border-radius:10px;
+  padding:.7rem 1.35rem;font-weight:700;font-size:.96rem;cursor:pointer;
+  border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn:active{transform:translateY(1px)}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover,.btn-primary:focus-visible{background:#c2662c;text-decoration:none;box-shadow:0 8px 20px rgba(217,119,58,.35)}
+.btn-ghost{background:rgba(255,255,255,.1);color:#eaf6f4;border-color:rgba(255,255,255,.4)}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:rgba(255,255,255,.2);text-decoration:none}
+.hero-figure{
+  border-radius:var(--radius);overflow:hidden;border:1px solid rgba(255,255,255,.25);
+  box-shadow:0 20px 50px rgba(0,0,0,.28);
+}
+.hero-figure figcaption{font-size:.82rem;color:#bfdedb;padding:.6rem .8rem;background:rgba(0,0,0,.22)}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2.5rem;position:relative;z-index:1}
+.stat{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:12px;padding:1rem}
+.stat b{display:block;font-size:clamp(1.3rem,3vw,1.8rem);color:#ffd5b3;line-height:1.2}
+.stat span{font-size:.86rem;color:#cfe9e5}
+
+/* sections */
+section{padding:clamp(2.5rem,6vw,4.5rem) 0}
+.section-head{max-width:70ch;margin-bottom:2rem}
+.section-head h2{font-size:clamp(1.4rem,3vw,2rem);margin:0 0 .6rem;color:var(--brand-dark)}
+.section-head p{margin:0;color:var(--ink-soft)}
+.eyebrow{
+  display:inline-block;font-size:.8rem;font-weight:800;letter-spacing:.18em;
+  color:var(--accent);text-transform:uppercase;margin-bottom:.4rem;
+}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 16px 34px rgba(18,74,71,.14);border-color:#b9d6d2}
+.card h3{margin:.2rem 0 .5rem;font-size:1.1rem;color:var(--brand-dark)}
+.card p{margin:0;color:var(--ink-soft);font-size:.96rem}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.25rem}
+.grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem}
+
+/* story */
+.story{background:var(--card);border-block:1px solid var(--line)}
+.story-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.story-text h2{font-size:clamp(1.4rem,3vw,2rem);margin:0 0 1rem;color:var(--brand-dark)}
+.story-text p{color:var(--ink-soft);margin:0 0 1rem}
+.story-media{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+.checklist{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.6rem}
+.checklist li{display:flex;gap:.6rem;align-items:flex-start;font-size:.96rem;color:var(--ink)}
+.checklist li::before{
+  content:"✓";flex:none;width:1.35rem;height:1.35rem;border-radius:50%;
+  background:var(--brand-light);color:var(--brand-dark);display:grid;place-items:center;font-size:.78rem;font-weight:800;margin-top:.2rem;
+}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem;align-items:center}
+.chip{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-soft);
+  padding:.42rem 1rem;border-radius:999px;font-size:.9rem;cursor:pointer;transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{display:flex;gap:.5rem;margin-left:auto}
+.search-box input{
+  border:1px solid var(--line);border-radius:10px;padding:.45rem .8rem;font-size:.92rem;
+  background:var(--card);color:var(--ink);min-width:200px;
+}
+.search-box input:focus{border-color:var(--brand)}
+.empty-note{display:none;color:var(--ink-soft);font-style:italic;padding:1rem 0}
+.empty-note.show{display:block}
+
+/* article cards */
+.post{display:flex;flex-direction:column;gap:.8rem}
+.post .thumb{border-radius:10px;overflow:hidden;aspect-ratio:16/10;background:var(--brand-light)}
+.post .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.post:hover .thumb img{transform:scale(1.05)}
+.post .meta{font-size:.82rem;color:var(--ink-soft);display:flex;gap:.6rem;flex-wrap:wrap}
+.post .tagline{display:inline-block;background:var(--accent-light);color:#9a4f1e;font-size:.76rem;font-weight:700;padding:.12rem .55rem;border-radius:6px}
+.post-actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:auto;padding-top:.4rem}
+.mini-btn{
+  border:1px solid var(--line);background:var(--bg);color:var(--ink-soft);
+  border-radius:9px;padding:.35rem .7rem;font-size:.84rem;cursor:pointer;transition:all .2s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.mini-btn.liked{background:var(--accent);border-color:var(--accent);color:#fff}
+.mini-btn.saved{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* timeline */
+.timeline{list-style:none;margin:0;padding:0;position:relative}
+.timeline::before{content:"";position:absolute;left:7px;top:.6rem;bottom:.6rem;width:2px;background:var(--line)}
+.timeline li{position:relative;padding:0 0 1.6rem 2rem}
+.timeline li::before{
+  content:"";position:absolute;left:0;top:.45rem;width:16px;height:16px;border-radius:50%;
+  background:var(--card);border:3px solid var(--brand);
+}
+.timeline h3{margin:0 0 .3rem;font-size:1.05rem;color:var(--brand-dark)}
+.timeline p{margin:0;color:var(--ink-soft);font-size:.95rem}
+
+/* faq */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:var(--card);margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;
+  font-size:1rem;font-weight:700;color:var(--brand-dark);cursor:pointer;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:inherit;
+}
+.faq-q:hover{background:var(--bg)}
+.faq-q .ic{flex:none;color:var(--accent);font-size:1.2rem;transition:transform .22s}
+.faq-item[open] .faq-q .ic{transform:rotate(45deg)}
+.faq-a{padding:0 1.1rem 1rem;color:var(--ink-soft);font-size:.96rem}
+.faq-a p{margin:0}
+
+/* band */
+.band{
+  background:linear-gradient(120deg,var(--brand-dark),var(--brand));color:#eaf6f4;
+  border-radius:calc(var(--radius) + 6px);padding:clamp(1.6rem,4vw,2.6rem);
+  display:grid;grid-template-columns:1fr auto;gap:1.5rem;align-items:center;
+}
+.band h2{margin:0 0 .5rem;font-size:clamp(1.3rem,2.6vw,1.7rem);color:#fff}
+.band p{margin:0;color:#cfe9e5;max-width:60ch}
+
+/* quote */
+.quote{
+  background:var(--card);border-left:4px solid var(--accent);border-radius:0 12px 12px 0;
+  padding:1.2rem 1.4rem;box-shadow:var(--shadow);margin:0;
+}
+.quote p{margin:0 0 .5rem;color:var(--ink);font-size:1.02rem}
+.quote cite{font-style:normal;color:var(--ink-soft);font-size:.88rem}
+
+/* footer */
+.site-footer{background:#0f3a37;color:#bfdcd9;padding:2.6rem 0 1.4rem;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h4{color:#fff;margin:0 0 .8rem;font-size:1rem}
+.site-footer p{margin:0 0 .6rem;font-size:.92rem;color:#a8c9c5}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+.site-footer a{color:#cfe9e5;font-size:.92rem}
+.site-footer a:hover{color:#ffd5b3}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.84rem;color:#8fb3af;
+}
+
+/* toast & top button */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+  background:#0f3a37;color:#eaf6f4;padding:.7rem 1.2rem;border-radius:10px;
+  font-size:.9rem;box-shadow:0 12px 30px rgba(0,0,0,.3);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--line);background:var(--card);color:var(--brand-dark);
+  font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .2s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+
+/* modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(15,58,55,.55);display:none;
+  align-items:center;justify-content:center;padding:1rem;z-index:100;
+}
+.modal-mask.open{display:flex}
+.modal{
+  background:var(--card);border-radius:var(--radius);max-width:520px;width:100%;
+  padding:1.6rem;box-shadow:0 24px 60px rgba(0,0,0,.3);animation:pop .22s ease-out;
+}
+@keyframes pop{from{transform:scale(.96);opacity:.4}to{transform:scale(1);opacity:1}}
+.modal h3{margin:0 0 .7rem;color:var(--brand-dark)}
+.modal p{color:var(--ink-soft);font-size:.95rem}
+.modal-actions{display:flex;justify-content:flex-end;gap:.6rem;margin-top:1.2rem}
+
+@media (max-width:1024px){
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr}
+  .hero-figure{order:-1}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:var(--card);
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  .main-nav.open{max-height:70vh;overflow:auto}
+  .main-nav ul{flex-direction:column;padding:.6rem 1rem 1rem;gap:.1rem}
+  .main-nav a{padding:.7rem .6rem}
+  .grid-3,.grid-2,.story-grid{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr 1fr}
+  .band{grid-template-columns:1fr}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{flex:1;min-width:0}
+  .footer-grid{grid-template-columns:1fr}
+  .timeline::before{left:6px}
+}
+@media (max-width:480px){
+  .stats{grid-template-columns:1fr}
+  .hero{padding:2rem 0}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div class="logo"><span class="logo-mark">西北军</span>西北军军首次做零内蒙25cm</div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#story">首作缘起</a></li>
+        <li><a href="#craft">制作流程</a></li>
+        <li><a href="#works">作品手记</a></li>
+        <li><a href="#detail">25cm解析</a></li>
+        <li><a href="#timeline">进度时间线</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <section class="hero" id="top" aria-labelledby="hero-title">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <p class="eyebrow">军军模型工作室 · 2026 首作记录</p>
+          <h1 id="hero-title">西北军军首次做<span>零内蒙25cm</span>的完整手记</h1>
+          <p class="lead">从零开始的第一次，往往最难。这一次，西北军军把第一次真正意义上的完整制作献给了零内蒙25cm。选料、开盒、清料、拼装、打磨、喷涂、旧化、贴标，每一步都留下了可以被复用的笔记，也留下了不少踩坑记录。这篇长文把整个过程摊开讲清楚，供准备入门的同好参考。</p>
+          <ul class="hero-tags">
+            <li>#西北军军首次做零内蒙25cm</li>
+            <li>#军军模型首作</li>
+            <li>#25cm比例</li>
+            <li>#零内蒙题材</li>
+          </ul>
+          <div class="btn-row">
+            <a class="btn btn-primary" href="#craft">查看制作流程</a>
+            <a class="btn btn-ghost" href="#works">阅读作品手记</a>
+          </div>
+        </div>
+        <figure class="hero-figure">
+          <img src="https://picsum.photos/seed/junjun25cm/900/600" alt="西北军军首次做零内蒙25cm作品的展示台，25厘米比例模型置于工作台灯光下" loading="eager">
+          <figcaption>首作完成照：零内蒙25cm，工作台自然光环境下的最终效果。</figcaption>
+        </figure>
+      </div>
+      <div class="stats" role="list">
+        <div class="stat" role="listitem"><b>25cm</b><span>本次作品比例</span></div>
+        <div class="stat" role="listitem"><b>17天</b><span>从开盒到完成</span></div>
+        <div class="stat" role="listitem"><b>6</b><span>涂装色层次</span></div>
+        <div class="stat" role="listitem"><b>3次</b><span>返工重做段落</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="story" id="story">
+    <div class="wrap story-grid">
+      <div class="story-text">
+        <p class="eyebrow">首作缘起</p>
+        <h2>为什么第一次要做零内蒙25cm</h2>
+        <p>在决定动手之前，西北军军已经站在货架前看了很久。尺寸上，25cm是一个很微妙的区间：它比小而精巧的迷你套件更容易堆放细节，又不会像更大比例那样占据整张桌子。题材上，零内蒙这个选择带着一种风雪与旷野的质感，也天然适合做旧化处理。</p>
+        <p>第一次总想一步到位，结果往往是把所有环节都做得不深。所以这一次的思路是反过来的：先保证结构正确，再保证颜色分层，最后才考虑细节丰富。把顺序理顺，第一次也能做出经得起细看的东西。</p>
+        <ul class="checklist">
+          <li>开工前确认工具齐全，剪钳、镊子、笔刀、砂纸、遮盖带按清单摆放</li>
+          <li>25cm比例主体固定件先干组，确认缝隙再用胶</li>
+          <li>零内蒙配色分三层：底色、阴影、高光，避免一次性涂满</li>
+          <li>旧化从轻开始，宁少不多，随时拍对比照留档</li>
+          <li>每完成一个阶段就打标签记录耗时，便于复盘</li>
+        </ul>
+      </div>
+      <figure class="story-media">
+        <img src="https://picsum.photos/seed/junjunwork/900/680" alt="西北军军工作台上的零内蒙25cm模型零件与工具，包含剪钳、砂纸和调色碟" loading="lazy">
+        <figcaption style="padding:.6rem .8rem;font-size:.84rem;color:#4b5a5d;background:#fff">工作台实拍：零件按颜色与工序列队，方便分批处理。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="craft">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">制作流程</p>
+        <h2>零内蒙25cm的八个制作环节</h2>
+        <p>下列环节按实际施工顺序排列。西北军军首次做零内蒙25cm时，把每一环都拆到最小，确保出错时只影响局部，不必整件重来。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <h3>一 · 清料与台账</h3>
+          <p>开盒后先清点所有板件与附件，按编号装进分格盒，对照清单逐项打勾。缺件、变形、缩胶在第一天就记录清楚，避免拼到一半才发现问题。</p>
+        </article>
+        <article class="card">
+          <h3>二 · 干组确认</h3>
+          <p>不涂胶先做一次完整干组，确认25cm比例下各部件咬合是否到位。干组能提前暴露缝隙与错位，是第一次制作最省时间的环节。</p>
+        </article>
+        <article class="card">
+          <h3>三 · 修边与打磨</h3>
+          <p>用笔刀修水口，再由粗到细逐级打磨。砂纸从400目一路换到1200目，边角处用打磨棒补位，确保上色前表面没有明显划痕。</p>
+        </article>
+        <article class="card">
+          <h3>四 · 分件与遮盖</h3>
+          <p>零内蒙题材的配色区块较多，分件上色比整体遮盖更可控。可拆的部分尽量拆分，不可拆的区域用遮盖带贴边，边缘压实防渗色。</p>
+        </article>
+        <article class="card">
+          <h3>五 · 底色与阴影</h3>
+          <p>底漆统一喷涂后，先压一层较深的阴影色，再以主色薄喷过渡。25cm的体量让阴影有足够的展示面积，层次比小比例更容易看得出来。</p>
+        </article>
+        <article class="card">
+          <h3>六 · 高光与冷暖</h3>
+          <p>受光面提一层偏暖的高光，背光面保留冷调。冷暖和对比是零内蒙题材最容易出效果的地方，注意不要一步涂到位，分两遍更自然。</p>
+        </article>
+        <article class="card">
+          <h3>七 · 旧化与积尘</h3>
+          <p>先用淡色渍洗让凹槽留住深度，再在底部与缝隙处扫少量积尘。旧化是减法思维，加之前先想清楚要表达的是风雪还是尘霜。</p>
+        </article>
+        <article class="card">
+          <h3>八 · 封层与归档</h3>
+          <p>消光或半光视题材选择，喷涂时保持距离与均匀移动。完成后拍照归档，记录棚光、自然光与暖光三组，方便后续对比。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="works" style="background:var(--card);border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">作品手记</p>
+        <h2>关于西北军军首次做零内蒙25cm的六篇笔记</h2>
+        <p>按主题分类，可筛选查看。每篇都配有独立的调整记录，欢迎点赞与收藏，方便之后回看。</p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="选材" aria-pressed="false">选材</button>
+        <button class="chip" data-filter="涂装" aria-pressed="false">涂装</button>
+        <button class="chip" data-filter="旧化" aria-pressed="false">旧化</button>
+        <button class="chip" data-filter="复盘" aria-pressed="false">复盘</button>
+        <div class="search-box">
+          <label for="searchInput" style="position:absolute;left:-9999px">搜索笔记</label>
+          <input id="searchInput" type="search" placeholder="搜索：25cm、遮盖、旧化…" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="grid-3" id="postGrid">
+        <article class="card post" data-cat="选材">
+          <div class="thumb"><img src="https://picsum.photos/seed/junjun01/600/380" alt="零内蒙25cm模型的开盒清料现场，板件按编号排列在分格盒中" loading="lazy"></div>
+          <div class="meta"><span class="tagline">选材</span><span>2026-11-16</span><span>阅读约 3 分钟</span></div>
+          <h3>开盒第一课：零内蒙25cm的板件清点</h3>
+          <p>第一次上手最容易忽略清点。西北军军把24个编号逐一核对，发现两处缩胶，提前处理后再干组，后续少走了不少弯路。</p>
+          <div class="post-actions">
+            <button class="mini-btn" data-like="0">♡ 喜欢 <span class="num">126</span></button>
+            <button class="mini-btn" data-save="0">☆ 收藏</button>
+            <button class="mini-btn" data-copy="1">🔗 复制链接</button>
+          </div>
+        </article>
+
+        <article class="card post" data-cat="涂装">
+          <div class="thumb"><img src="https://picsum.photos/seed/junjun02/600/380" alt="零内蒙25cm模型涂装过程，手持式喷笔与遮盖带覆盖的模型表面" loading="lazy"></div>
+          <div class="meta"><span class="tagline">涂装</span><span>2026-11-20</span><span>阅读约 4 分钟</span></div>
+          <h3>三层配色法：让25cm的体量立住</h3>
+          <p>底色、阴影、高光三层之间不追求一步到位。西北军军把每次喷涂的稀释比例记在本子上，第二天回看才发现第二遍薄喷才是关键。</p>
+          <div class="post-actions">
+            <button class="mini-btn" data-like="0">♡ 喜欢 <span class="num">203</span></button>
+            <button class="mini-btn" data-save="0">☆ 收藏</button>
+            <button class="mini-btn" data-copy="1">🔗 复制链接</button>
+          </div>
+        </article>
+
+        <article class="card post" data-cat="旧化">
+          <div class="thumb"><img src="https://picsum.photos/seed/junjun03/600/380" alt="零内蒙25cm模型旧化处理特写，缝隙处积尘与渍洗层次清晰" loading="lazy"></div>
+          <div class="meta"><span class="tagline">旧化</span><span>2026-11-24</span><span>阅读约 3 分钟</span></div>
+          <h3>宁少不多的旧化：雪与尘之间的分寸</h3>
+          <p>旧化好看与否，取决于表达清楚什么。这次把积尘集中在底部与凹槽，风雪留下的浅痕只在受风面保留，整体看起来干净但耐看。</p>
+          <div class="post-actions">
+            <button class="mini-btn" data-like="0">♡ 喜欢 <span class="num">158</span></button>
+            <button class="mini-btn" data-save="0">☆ 收藏</button>
+            <button class="mini-btn" data-copy="1">🔗 复制链接</button>
+          </div>
+        </article>
+
+        <article class="card post" data-cat="复盘">
+          <div class="thumb"><img src="https://picsum.photos/seed/junjun04/600/380" alt="西北军军复盘笔记本，记录零内蒙25cm各阶段耗时与返工原因" loading="lazy"></div>
+          <div class="meta"><span class="tagline">复盘</span><span>2026-11-27</span><span>阅读约 4 分钟</span></div>
+          <h3>三次返工都发生在哪里</h3>
+          <p>返工其实是最好的老师。第一次是遮盖渗色，第二次是消光发白，第三次是贴标移位。三个问题分别对应遮盖、湿度与定位经验。</p>
+          <div class="post-actions">
+            <button class="mini-btn" data-like="0">♡ 喜欢 <span class="num">97</span></button>
+            <button class="mini-btn" data-save="0">☆ 收藏</button>
+            <button class="mini-btn" data-copy="1">🔗 复制链接</button>
+          </div>
+        </article>
+
+        <article class="card post" data-cat="涂装">
+          <div class="thumb"><img src="https://picsum.photos/seed/junjun05/600/380" alt="零内蒙25cm模型的冷调背光面与暖调高光面对比细节" loading="lazy"></div>
+          <div class="meta"><span class="tagline">涂装</span><span>2026-11-29</span><span>阅读约 3 分钟</span></div>
+          <h3>冷暖对比：让零内蒙题材有空气感</h3>
+          <p>暖高光与冷阴影的组合，比单纯加对比更耐看。西北军军首次做零内蒙25cm时，把这一步放在最后压轴，成品出来确实透亮了不少。</p>
+          <div class="post-actions">
+            <button class="mini-btn" data-like="0">♡ 喜欢 <span class="num">174</span></button>
+            <button class="mini-btn" data-save="0">☆ 收藏</button>
+            <button class="mini-btn" data-copy="1">🔗 复制链接</button>
+          </div>
+        </article>
+
+        <article class="card post" data-cat="选材">
+          <div class="thumb"><img src="https://picsum.photos/seed/junjun06/600/380" alt="成品展示台上的零内蒙25cm作品，自然光下的整体效果" loading="lazy"></div>
+          <div class="meta"><span class="tagline">选材</span><span>2026-12-01</span><span>阅读约 3 分钟</span></div>
+          <h3>展示台与灯光：让25cm被看见</h3>
+          <p>成品再好看，灯光不对也会打折。西北军军试了三种光源，最后选偏中性的侧光，既保留阴影层次，又不把冷调压平。</p>
+          <div class="post-actions">
+            <button class="mini-btn" data-like="0">♡ 喜欢 <span class="num">142</span></button>
+            <button class="mini-btn" data-save="0">☆ 收藏</button>
+            <button class="mini-btn" data-copy="1">🔗 复制链接</button>
+          </div>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote">没有找到匹配的手记，换个关键词或分类试试。</p>
+
+      <blockquote class="quote" style="margin-top:2rem">
+        <p>“第一次不需要做出完美的东西，但需要留下一份能被复用的记录。西北军军首次做零内蒙25cm最大的收获，是学会了把顺序排对。”</p>
+        <cite>—— 西北军军 · 2026年冬，工作台边</cite>
+      </blockquote>
+    </div>
+  </section>
+
+  <section id="detail">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">25cm解析</p>
+        <h2>为什么25cm是入门与进阶的交接点</h2>
+        <p>尺寸决定了工作量与观感。25cm在细节展示与桌面占用之间找到了平衡，也是很多人愿意把它当作第一次完整制作目标的原因。</p>
+      </div>
+      <div class="grid-2">
+        <div class="card">
+          <h3>体积与细节的平衡</h3>
+          <p>25cm意味着表面有足够空间容纳分色与层次，喷笔能够更从容地过渡，不会像小比例那样容易一笔糊成一片。同时，它又不会要求你准备大型摄影棚，普通桌面加一盏侧光就能拍出像样的成品照。</p>
+        </div>
+        <div class="card">
+          <h3>零内蒙题材的表达空间</h3>
+          <p>零内蒙常联想到风雪、旷野与霜尘，这些元素在涂装上依赖对比与层次。25cm的尺寸让积尘、风雪痕、浅磨损这些细节有地方落，旧化时不至于把整体压得发脏。</p>
+        </div>
+        <div class="card">
+          <h3>时间成本的合理区间</h3>
+          <p>从开盒到完成，本次用了17天，其中拼装与打磨占一半。25cm的工作量既不会短到失去过程感，也不会长到让人在中途泄气，适合安排为一段完整的学习周期。</p>
+        </div>
+        <div class="card">
+          <h3>新手可以复用的顺序</h3>
+          <p>清料、干组、打磨、分件、底色、阴影、高光、旧化、封层，这套顺序在25cm上跑通后，换题材也能继续沿用。西北军军首次做零内蒙25cm时把它写成卡片贴在桌角，每天都对着看一遍。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="timeline" style="background:var(--card);border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">进度时间线</p>
+        <h2>17天，从空桌面到成品上台</h2>
+      </div>
+      <div class="grid-2">
+        <ol class="timeline">
+          <li><h3>第1—2天 · 清料与干组</h3><p>清点编号、记录缩胶，完成第一次干组，确认整体结构没有错位。</p></li>
+          <li><h3>第3—5天 · 修边打磨</h3><p>逐级打磨水口与边缘，处理平面接缝，为后续上色准备干净的表面。</p></li>
+          <li><h3>第6—8天 · 分件与底漆</h3><p>拆分可动部分与配色区块，统一底漆，等待干燥后进入分层涂装。</p></li>
+          <li><h3>第9—12天 · 分层涂装</h3><p>底色、阴影、高光依次进行，中间插入一次返工，重做遮盖区域。</p></li>
+        </ol>
+        <ol class="timeline">
+          <li><h3>第13—14天 · 旧化处理</h3><p>渍洗留住凹槽深度，底部与缝隙少量积尘，整体控制在干净耐看的范围内。</p></li>
+          <li><h3>第15天 · 封层与检查</h3><p>消光喷涂出现轻微发白，用半光薄补处理，最终选择中性光泽。</p></li>
+          <li><h3>第16天 · 贴标与微调</h3><p>贴标位置重新定位一次，边缘压实后补涂保护层。</p></li>
+          <li><h3>第17天 · 归档与拍摄</h3><p>三种光源各拍一组，整理笔记与耗时记录，写下后续改进清单。</p></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">常见问题</p>
+        <h2>关于这次首作的六个问答</h2>
+      </div>
+
+      <details class="faq-item" open>
+        <summary class="faq-q">第一次做25cm，需要准备哪些基础工具？<span class="ic">＋</span></summary>
+        <div class="faq-a"><p>剪钳、笔刀、镊子、砂纸组、遮盖带、分装皿与喷笔是最基础的组合。如果暂时没有喷笔，也可以先用海绵与干刷过渡，但25cm的面积较大，喷笔的效率会明显更高。</p></div>
+      </details>
+
+      <details class="faq-item">
+        <summary class="faq-q">零内蒙题材的配色怎么把握？<span class="ic">＋</span></summary>
+        <div class="faq-a"><p>先定主色，再压阴影，最后提冷暖对比。零内蒙常见的风雪感来自低饱和与冷调阴影，高光适当偏暖可以避免整体发灰。记住分两遍薄涂，比一遍厚涂更稳。</p></div>
+      </details>
+
+      <details class="faq-item">
+        <summary class="faq-q">旧化做到什么程度算合适？<span class="ic">＋</span></summary>
+        <div class="faq-a"><p>判断标准是“看得清结构”。远看有整体气氛，近看能分辨分色与体积，说明分寸刚好。西北军军首次做零内蒙25cm时，先少量试做，拍照回看后再决定是否继续加。</p></div>
+      </details>
+
+      <details class="faq-item">
+        <summary class="faq-q">遮盖渗色怎么避免？<span class="ic">＋</span></summary>
+        <div class="faq-a"><p>分件优先，暂时不能拆的区域用遮盖带贴边并沿边缘压实，喷笔保持垂直、少量多遍。出现渗色时，用细笔沿边界局部修正，不必整块重喷。</p></div>
+      </details>
+
+      <details class="faq-item">
+        <summary class="faq-q">消光发白是什么原因？<span class="ic">＋</span></summary>
+        <div class="faq-a"><p>多数情况与湿度、距离或涂层过厚有关。调整为少量薄喷、拉远一点距离，必要时在通风干燥环境操作。已发白的区域可以用半光薄补中和，不必整件返工。</p></div>
+      </details>
+
+      <details class="faq-item">
+        <summary class="faq-q">新手最该记住的一条建议是什么？<span class="ic">＋</span></summary>
+        <div class="faq-a"><p>把顺序排对，比把每步做满更重要。清料、干组、分层涂装这套顺序跑通，第一次制作的整体观感就有了保障。</p></div>
+      </details>
+
+      <div class="band" style="margin-top:2.4rem">
+        <div>
+          <h2>想继续看后续作品与手记？</h2>
+          <p>西北军军会持续更新零内蒙25cm的返工复盘、工具清单与新作品记录。收藏本页，或把链接分享给同样在准备第一次制作的朋友。</p>
+        </div>
+        <div class="btn-row">
+          <button class="btn btn-primary" id="shareBtn">分享给同好</button>
+          <button class="btn btn-ghost" id="topBtn" style="border-color:rgba(255,255,255,.5)">回到顶部</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>西北军军首次做零内蒙25cm</h4>
+        <p>一篇关于第一次完整制作的长记录。涵盖零内蒙25cm的选材、拼装、涂装与旧化流程，配有可复用的经验条目。</p>
+        <p>内容更新于 2026年12月3日。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#story">首作缘起</a></li>
+          <li><a href="#craft">制作流程</a></li>
+          <li><a href="#works">作品手记</a></li>
+          <li><a href="#detail">25cm解析</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>相关关键词</h4>
+        <ul>
+          <li>军军模型首作</li>
+          <li>零内蒙25cm</li>
+          <li>25cm比例制作</li>
+          <li>模型旧化分层</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 西北军军模型工作室 · 保留所有权利</span>
+      <span>本页为品牌官网首页，内容仅用于作品展示</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">分享提示</h3>
+    <p id="modalBody">链接已准备好，可以复制后发送给朋友，也可以直接收藏本页，后续还会更新零内蒙25cm的复盘与工具清单。</p>
+    <div class="modal-actions">
+      <button class="mini-btn" id="modalCopy">复制链接</button>
+      <button class="mini-btn" id="modalClose">关闭</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "西北军军首次做零内蒙25cm",
+  "url": "https://www.example.com/",
+  "description": "西北军军首次做零内蒙25cm的完整制作手记，包含25cm比例解析、分层涂装与旧化流程。",
+  "inLanguage": "zh-CN",
+  "datePublished": "2026-12-03",
+  "publisher": {
+    "@type": "Organization",
+    "name": "西北军军模型工作室"
+  },
+  "about": ["零内蒙25cm", "军军模型首作", "模型制作"]
+}
+</script>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 导航';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 导航';
+    }
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 筛选 + 搜索
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var posts = Array.prototype.slice.call(document.querySelectorAll('#postGrid .post'));
+  var searchInput = document.getElementById('searchInput');
+  var emptyNote = document.getElementById('emptyNote');
+  var activeFilter = 'all';
+
+  function applyFilters(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    posts.forEach(function(p){
+      var cat = p.dataset.cat;
+      var text = p.textContent.toLowerCase();
+      var okCat = (activeFilter === 'all') || (cat === activeFilter);
+      var okQuery = !q || text.indexOf(q) > -1;
+      var show = okCat && okQuery;
+      p.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyNote.classList.toggle('show', visible === 0);
+  }
+
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(x){ x.setAttribute('aria-pressed','false'); });
+      c.setAttribute('aria-pressed','true');
+      activeFilter = c.dataset.filter;
+      applyFilters();
+    });
+  });
+  searchInput.addEventListener('input', applyFilters);
+
+  // 点赞 / 收藏 / 复制
+  document.querySelectorAll('#postGrid .post').forEach(function(post){
+    var likeBtn = post.querySelector('[data-like]');
+    var saveBtn = post.querySelector('[data-save]');
+    var copyBtn = post.querySelector('[data-copy]');
+    var num = likeBtn.querySelector('.num');
+
+    likeBtn.addEventListener('click', function(){
+      var liked = likeBtn.classList.toggle('liked');
+      var base = parseInt(num.dataset.base || num.textContent, 10);
+      num.dataset.base = base;
+      num.textContent = liked ? base + 1 : base;
+      likeBtn.firstChild.nodeValue = liked ? '♥ 已喜欢 ' : '♡ 喜欢 ';
+    });
+
+    saveBtn.addEventListener('click', function(){
+      var saved = saveBtn.classList.toggle('saved');
+      saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已收藏这篇手记' : '已取消收藏');
+    });
+
+    copyBtn.addEventListener('click', function(){
+      var url = location.href + '#' + (post.querySelector('h3') ? post.querySelector('h3').textContent.trim() : '');
+      copyText(url, '链接已复制，可分享给同好');
+    });
+  });
+
+  function copyText(text, okMsg){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){ showToast(okMsg); }, function(){ fallbackCopy(text, okMsg); });
+    }else{
+      fallbackCopy(text, okMsg);
+    }
+  }
+  function fallbackCopy(text, okMsg){
+    var ta = document.createElement('textarea');
+    ta.value = text; ta.style.position='fixed'; ta.style.left='-9999px';
+    document.body.appendChild(ta); ta.select();
+    try{ document.execCommand('copy'); showToast(okMsg); }catch(e){ showToast('复制失败，请手动复制'); }
+    document.body.removeChild(ta);
+  }
+
+  // 分享弹窗
+  var modalMask = document.getElementById('modalMask');
+  var shareBtn = document.getElementById('shareBtn');
+  var modalClose = document.getElementById('modalClose');
+  var modalCopy = document.getElementById('modalCopy');
+  function openModal(){
+    modalMask.classList.add('open');
+    modalClose.focus();
+  }
+  function closeModal(){
+    modalMask.classList.remove('open');
+  }
+  shareBtn.addEventListener('click', openModal);
+  modalClose.addEventListener('click', closeModal);
+  modalMask.addEventListener('click', function(e){ if(e.target === modalMask) closeModal(); });
+  modalCopy.addEventListener('click', function(){ copyText(location.href, '页面链接已复制'); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && modalMask.classList.contains('open')) closeModal(); });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  var topBtn = document.getElementById('topBtn');
+  function scrollTop(){ window.scrollTo({top:0, behavior:'smooth'}); }
+  toTop.addEventListener('click', scrollTop);
+  topBtn.addEventListener('click', scrollTop);
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+
+  // FAQ 互斥展开（保持手风琴质感）
+  var faqs = Array.prototype.slice.call(document.querySelectorAll('.faq-item'));
+  faqs.forEach(function(f){
+    f.querySelector('.faq-q').addEventListener('click', function(){
+      var willOpen = !f.open;
+      faqs.forEach(function(x){ x.open = false; });
+      f.open = willOpen;
+    });
+  });
+
+  // 导航高亮
+  var sections = ['story','craft','works','detail','timeline','faq'].map(function(id){ return document.getElementById(id); });
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.main-nav a'));
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ if(s) io.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
